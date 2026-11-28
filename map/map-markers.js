@@ -173,7 +173,7 @@ var obj = [
  "lki":"CUEVAS_DE_SAN_MARCOS__MALAGA_______", 
  "lko":"MALAGA", 
  "cty":"MÁLAGA", 
- "text":"Ciudad the MÁLAGA,  (N45,0 W4,0).;144 individuos: 44 ascendientes, 85 primos, 15 otros.;Apellidos más comunes: BENÍTEZ ARIZA, RUANO ARIZA, ARIZA ARIZA, LÓPEZ BENÍTEZ, RUANO DURÁN.;183 eventos: 135 nacimientos, 13 matrimonios, 33 muertes, 2 otros.;se ha producido entre \"1794\" y \"24 Dic 2024\"." 
+ "text":"Ciudad the MÁLAGA,  (N45,0 W4,0).;152 individuos: 52 ascendientes, 85 primos, 15 otros.;Apellidos más comunes: BENÍTEZ ARIZA, RUANO ARIZA, ARIZA ARIZA, LÓPEZ BENÍTEZ, RUANO DURÁN.;191 eventos: 143 nacimientos, 13 matrimonios, 33 muertes, 2 otros.;se ha producido entre \"1794\" y \"24 Dic 2024\"." 
  },
 
 {
@@ -356,16 +356,16 @@ var obj = [
  "x": "-4.0", 
  "y":"45.0", 
  "s":"l", 
- "a":"c", 
+ "a":"s", 
  "t":"bd", 
  "d":"3", 
- "min":"0", 
- "max":"0", 
+ "min":"1825", 
+ "max":"1825", 
  "lkp":"citiesdetails_01.html", 
  "lki":"RUTE__CORDOBA_______", 
  "lko":"CORDOBA", 
  "cty":"CÓRDOBA", 
- "text":"Ciudad the CÓRDOBA,  (N45,0 W4,0).;3 individuos: 3 primos.;Apellidos más comunes: ARIZA, ARIZA ARIZA.;3 eventos: 2 nacimientos, 1 muertes.;" 
+ "text":"Ciudad the CÓRDOBA,  (N45,0 W4,0).;5 individuos: 2 ascendientes, 3 primos.;Apellidos más comunes: ARIZA, ARIZA ARIZA, MOYANO ROLDÁN, ROLDÁN HARIZA.;5 eventos: 4 nacimientos, 1 muertes.;se ha producido el \"1825\"." 
  },
 
 {
