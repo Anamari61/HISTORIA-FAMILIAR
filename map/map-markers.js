@@ -71,13 +71,13 @@ var obj = [
  "a":"s", 
  "t":"b", 
  "d":"3", 
- "min":"1899", 
+ "min":"1881", 
  "max":"1899", 
  "lkp":"citiesdetails_01.html", 
  "lki":"BAENA__CORDOBA_______", 
  "lko":"CORDOBA", 
  "cty":"CÓRDOBA", 
- "text":"Ciudad the CÓRDOBA,  (N45,0 W4,0).;2 individuos: 2 ascendientes.;Apellidos más comunes: ARIAS CARRILLO, BENÍTEZ ARIAS.;2 eventos: 2 nacimientos.;se ha producido el \"13 Oct 1899\"." 
+ "text":"Ciudad the CÓRDOBA,  (N45,0 W4,0).;2 individuos: 2 ascendientes.;Apellidos más comunes: ARIAS CARRILLO, BENÍTEZ ARIAS.;2 eventos: 2 nacimientos.;se ha producido entre \"13 Mar 1881\" y \"13 Oct 1899\"." 
  },
 
 {

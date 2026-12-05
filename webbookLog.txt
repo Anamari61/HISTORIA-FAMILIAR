@@ -2,7 +2,7 @@ Iniciada la generación del Webbook
 ----------- WebBook  - Publicación mejorada localmente o en Internet -----------
 WebBook  - 13.0.13853
 ----------- Inicio de la generación de páginas -----------
-Sat Nov 28 13:07:23 CET 2026
+Fri Dec 04 13:32:52 CET 2026
  
  
 ----------- Parámetros usados durante la generación -----------
@@ -124,6 +124,6 @@ No se requiere subida del archivo
 ----------- Mostrando páginas WEB -----------
 file://C:/Users/Ana/.ancestris/13/WebBook/index.html
  
-Sat Nov 28 13:07:25 CET 2026
+Fri Dec 04 13:32:54 CET 2026
 ----------- Fin de la generación de páginas -----------
 Generación del Webbook completada con éxito :))))
